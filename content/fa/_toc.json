@@ -1,0 +1,17 @@
+{
+  "title":"ساخت ذهن برنامه‌نویس",
+  "lang":"fa",
+  "dir":"rtl",
+  "items":[
+    {"id":"mindset-01","type":"mindset","title":"فصل ۱ — برنامه‌نویسی یعنی چه؟","file":"mindset-01.html"},
+    {"id":"mindset-02","type":"mindset","title":"فصل ۲ — تفاوت ذهن مبتدی و حرفه‌ای","file":"mindset-02.html"},
+    {"id":"mindset-03","type":"mindset","title":"فصل ۳ — خطر فریم‌ورک بدون معماری","file":"mindset-03.html"},
+    {"id":"mindset-04","type":"mindset","title":"فصل ۴ — مفهوم مسئولیت","file":"mindset-04.html"},
+    {"id":"mindset-05","type":"mindset","title":"فصل ۵ — کد برای انسان‌ها","file":"mindset-05.html"},
+    {"id":"mindset-06","type":"mindset","title":"فصل ۶ — روش خواندن و تمرین ذهنی","file":"mindset-06.html"},
+
+    {"id":"day-01","type":"day","title":"روز ۱ — مبانی PHP","file":"day-01.html"},
+    {"id":"day-02","type":"day","title":"روز ۲ — شرط‌ها و حلقه‌ها","file":"day-02.html"},
+    {"id":"day-03","type":"day","title":"روز ۳ — آرایه تو در تو و توابع","file":"day-03.html"}
+  ]
+}

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ساخت ذهن برنامه‌نویس</title>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__left">
+<h1 class="brand" id="appTitle">ساخت ذهن برنامه‌نویس</h1>
+<p class="sub" id="appSub">نسخه آفلاین / قابل چاپ</p>
+
+  </div>
+
+  <div class="topbar__right">
+    <button id="langToggle" class="iconbtn" type="button" title="تغییر زبان (FA/EN)">
+      <span class="iconbtn__text">FA</span>
+    </button>
+
+    <button id="searchOpen" class="iconbtn" type="button" title="جستجو">
+      <img class="iconbtn__icon" alt="Search" src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/search.svg">
+    </button>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="sidebar">
+    <div class="sidebar__head">
+      <h2 id="tocTitle">فهرست</h2>
+    </div>
+    <nav id="toc"></nav>
+  </aside>
+
+  <section class="content" id="content">
+    <h2>خوش آمدی 👋</h2>
+    <p>از فهرست سمت راست یک فصل را انتخاب کن. برای جستجو از آیکون سرچ بالا استفاده کن.</p>
+  </section>
+</main>
+
+<!-- Search Modal -->
+<div id="searchModal" class="modal" aria-hidden="true">
+  <div class="modal__backdrop" data-close="1"></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="searchTitle">
+    <div class="modal__head">
+      <h3 id="searchTitle">جستجو</h3>
+      <button id="searchClose" class="iconbtn" type="button" title="بستن">
+        <img class="iconbtn__icon" alt="Close" src="https://cdn.jsdelivr.net/npm/@tabler/icons@latest/icons/x.svg">
+      </button>
+    </div>
+
+    <div class="modal__body">
+      <input id="searchInput" class="search__input" type="search" placeholder="عبارت مورد نظر را بنویس…" autocomplete="off">
+      <div class="search__meta" id="searchMeta"></div>
+      <div class="search__results" id="searchResults"></div>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/progress.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

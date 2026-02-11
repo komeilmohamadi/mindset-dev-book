@@ -1,0 +1,17 @@
+{
+  "title":"Build a Developer Mindset",
+  "lang":"en",
+  "dir":"ltr",
+  "items":[
+    {"id":"mindset-01","type":"mindset","title":"Chapter 1 — What is Programming (Beyond Code)?","file":"mindset-01.html"},
+    {"id":"mindset-02","type":"mindset","title":"Chapter 2 — Beginner vs Professional Mindset","file":"mindset-02.html"},
+    {"id":"mindset-03","type":"mindset","title":"Chapter 3 — Framework Without Architecture is Risky","file":"mindset-03.html"},
+    {"id":"mindset-04","type":"mindset","title":"Chapter 4 — Responsibility in Code","file":"mindset-04.html"},
+    {"id":"mindset-05","type":"mindset","title":"Chapter 5 — Write Code for Humans","file":"mindset-05.html"},
+    {"id":"mindset-06","type":"mindset","title":"Chapter 6 — How to Read This Book (Mental Practice)","file":"mindset-06.html"},
+
+    {"id":"day-01","type":"day","title":"Day 1 — PHP Fundamentals","file":"day-01.html"},
+    {"id":"day-02","type":"day","title":"Day 2 — Conditions and Loops","file":"day-02.html"},
+    {"id":"day-03","type":"day","title":"Day 3 — Nested Arrays and Functions","file":"day-03.html"}
+  ]
+}
